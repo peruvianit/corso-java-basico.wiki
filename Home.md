@@ -1,7 +1,7 @@
 `Prima Parte - linguaggio`
 
 * [Introduzione](https://github.com/peruvianit/corso-java-basico/wiki/Introduzione)
-* JVM (Java virtual machine)
+* [JVM (Java virtual machine)](https://github.com/peruvianit/corso-java-basico/wiki/JVM-(Java-virtual-machine))
 * Installazione e configurazione del ambiente di sviluppo
 * [Hello Word](https://github.com/peruvianit/corso-java-basico/wiki/Hello-Word)
 * [Variabili](https://github.com/peruvianit/corso-java-basico/wiki/Variabili)
