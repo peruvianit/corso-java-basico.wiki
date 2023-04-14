@@ -8,7 +8,7 @@
 * [Classi Wrapper](https://github.com/peruvianit/corso-java-basico/wiki/Classi-Wrapper)
 * [Operatori](https://github.com/peruvianit/corso-java-basico/wiki/Operatori)
 * [Stringhe](https://github.com/peruvianit/corso-java-basico/wiki/String)
-* Array
+* [Array](https://github.com/peruvianit/corso-java-basico/wiki/Array)
 * Lettura dati dalla tastiera (input e output)
 * Istruzioni condizionali
 * Istruzione Switch
