@@ -1,4 +1,2 @@
-# Introduzione
-
 Java è un linguaggio di programmazione ad alto livello sviluppato da Sun Microsystems nel 1995. Il linguaggio Java è stato creato a partire da ricerche effettuate alla Stanford University agli inizi degli anni novanta. Java è stato uno dei primi linguaggi di programmazione ad essere integrato con HTML e JavaScript. Java è stato creato per essere un linguaggio di programmazione indipendente dalla piattaforma. Ciò significa che il codice Java può essere eseguito su qualsiasi piattaforma che supporta la JVM (Java Virtual Machine).
 Java viene utilizzato per sviluppare applicazioni desktop, applicazioni web e applicazioni mobili. Java è anche utilizzato per lo sviluppo di applet, che sono piccoli programmi che vengono eseguiti all’interno di un browser web. Java è stato utilizzato per sviluppare una vasta gamma di applicazioni, tra cui giochi, applicazioni aziendali e applicazioni scientifiche.
