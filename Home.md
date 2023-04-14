@@ -3,7 +3,7 @@
 * [Introduzione](https://github.com/peruvianit/corso-java-basico/wiki/Introduzione)
 * Installazione e configurazione del ambiente di sviluppo
 * Hello Word!
-* Variabili
+* [Variabili](https://github.com/peruvianit/corso-java-basico/wiki/Variabili)
 * Tipi dati primitivi
 * Classi Wrapper
 * Operatori
