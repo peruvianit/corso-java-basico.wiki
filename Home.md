@@ -2,7 +2,7 @@
 
 * [Introduzione](https://github.com/peruvianit/corso-java-basico/wiki/Introduzione)
 * Installazione e configurazione del ambiente di sviluppo
-* Hello Word!
+* [Hello Word](https://github.com/peruvianit/corso-java-basico/wiki/Hello-Word)
 * [Variabili](https://github.com/peruvianit/corso-java-basico/wiki/Variabili)
 * [Tipi dati primitivi](https://github.com/peruvianit/corso-java-basico/wiki/Tipi-dati-primitivi)
 * [Classi Wrapper](https://github.com/peruvianit/corso-java-basico/wiki/Classi-Wrapper)
