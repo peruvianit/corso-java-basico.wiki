@@ -2,7 +2,7 @@ In **Java**, una variabile è un contenitore che memorizza un valore. Ogni varia
 
 Le variabili locali sono dichiarate all’interno di un metodo e sono utilizzate solo all’interno del metodo stesso. Le variabili di istanza sono dichiarate all’interno di una classe ma all’esterno dei metodi e sono utilizzate da tutti i metodi della classe. Le variabili di classe sono dichiarate all’interno di una classe ma all’esterno dei metodi e sono utilizzate da tutti i metodi della classe.
 
-Ci sono dati primitivi e non primitivi. I tipi di dati primitivi sono predefiniti in Java e hanno sempre un valore. I tipi non primitivi sono invece definiti dall’utente e possono essere **null**. Inoltre, i tipi primitivi iniziano con una lettera minuscola mentre i tipi non primitivi iniziano con una lettera maiuscola1.
+Ci sono dati primitivi e non primitivi. I tipi di dati primitivi sono predefiniti in Java e hanno sempre un valore. I tipi non primitivi sono invece definiti dall’utente e possono essere **null**. Inoltre, i tipi primitivi iniziano con una lettera minuscola mentre i tipi non primitivi iniziano con una lettera maiuscola.
 
 Java definisce <ins>**8** tipi di dati primitivi</ins> che sono:
 
