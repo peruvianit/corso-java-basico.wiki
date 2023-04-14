@@ -70,5 +70,5 @@ alcuni consigli per scegliere un buon nome per una variabile in **Java**:
 
 * Usa nomi descrittivi e significativi che riflettano il contenuto della variabile.
 * Usa nomi che siano facili da leggere e pronunciare.
-* Usa la convenzione di denominazione Java: il nome della variabile dovrebbe iniziare con una lettera minuscola e le parole successive dovrebbero iniziare con una lettera maiuscola **(notazione CamelCase)**.
+* Usa la convenzione di denominazione Java: il nome della variabile dovrebbe iniziare con una lettera minuscola e le parole successive dovrebbero iniziare con una lettera maiuscola **(notazione lowerCamelCase)**.
 * Evita di usare parole chiave riservate di Java come nomi di variabili.
