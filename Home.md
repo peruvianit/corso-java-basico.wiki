@@ -6,7 +6,7 @@
 * [Variabili](https://github.com/peruvianit/corso-java-basico/wiki/Variabili)
 * [Tipi dati primitivi](https://github.com/peruvianit/corso-java-basico/wiki/Tipi-dati-primitivi)
 * [Classi Wrapper](https://github.com/peruvianit/corso-java-basico/wiki/Classi-Wrapper)
-* Operatori
+* [Operatori](https://github.com/peruvianit/corso-java-basico/wiki/Operatori)
 * [Stringhe](https://github.com/peruvianit/corso-java-basico/wiki/String)
 * Array
 * Lettura dati dalla tastiera (input e output)
