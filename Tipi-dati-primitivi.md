@@ -1,4 +1,6 @@
-Ci sono dati primitivi e non primitivi. I tipi di dati primitivi sono predefiniti in Java e hanno sempre un valore. I tipi non primitivi sono invece definiti dall’utente e possono essere **null**. Inoltre, i tipi primitivi iniziano con una lettera minuscola mentre i tipi non primitivi iniziano con una lettera maiuscola.
+In **Java**, la parola chiave “**null**” viene <ins>utilizzata per indicare un valore o un oggetto inesistente</ins>. Può essere utilizzato in vari modi, ad esempio per indicare che una stringa è vuota oppure una variabile senza alcun valore assegnato, <ins>un riferimento mancante</ins>.
+
+Ci sono **dati primitivi** e **non primitivi**. I tipi di dati primitivi sono predefiniti in Java e hanno sempre un valore. I tipi non primitivi sono invece definiti dall’utente e possono essere **null**. Inoltre, i tipi primitivi iniziano con una lettera minuscola mentre i tipi non primitivi iniziano con una lettera maiuscola.
 
 Java definisce <ins>**8** tipi di dati primitivi</ins> che sono:
 
