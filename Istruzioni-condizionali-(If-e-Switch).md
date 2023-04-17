@@ -6,6 +6,7 @@ L’istruzione **switch** invece <ins>consente di selezionare uno dei tanti bloc
 
 Esempio di utilizzo delle istruzioni condizionali in **Java**:
 
+# Istruzione : if
 ```java
     int x = 5;
     if (x > 5) {
@@ -13,6 +14,11 @@ Esempio di utilizzo delle istruzioni condizionali in **Java**:
     } else {
       System.out.println("x è minore o uguale a 5");
     }
+```
+Nell’esempio sopra, l’istruzione **if** viene utilizzata per controllare se la variabile x è maggiore di 5. Se la condizione è vera, viene stampato “x è maggiore di 5”, altrimenti viene stampato “x è minore o uguale a 5”.
+
+# Istruzione : switch
+```java
 
     int day = 2;
     switch (day) {
@@ -44,9 +50,10 @@ Esempio di utilizzo delle istruzioni condizionali in **Java**:
 }
 ```
 
-Nell’esempio sopra, l’istruzione **if** viene utilizzata per controllare se la variabile x è maggiore di 5. Se la condizione è vera, viene stampato “x è maggiore di 5”, altrimenti viene stampato “x è minore o uguale a 5”.
-
 L’istruzione **switch** invece viene utilizzata per selezionare uno dei tanti blocchi di codice da eseguire in base al valore della variabile day. In questo caso, se il valore della variabile day è uguale a 5, viene stampato “Martedì”.
+
+
+# Istruzione : operatore ternario
 
 In **Java**, è possibile utilizzare l’istruzione **if else** in una singola linea di codice. Questo è noto come operatore ternario.
 
