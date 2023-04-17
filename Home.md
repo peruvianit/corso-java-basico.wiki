@@ -11,7 +11,6 @@
 * [Stringhe](https://github.com/peruvianit/corso-java-basico/wiki/String)
 * [Array](https://github.com/peruvianit/corso-java-basico/wiki/Array)
 * [Lettura dati dalla tastiera (input e output)](https://github.com/peruvianit/corso-java-basico/wiki/Lettura-dati-dalla-tastiera-(input-e-output))
-* Istruzioni condizionali
-* Istruzione Switch
+* [Istruzioni condizionali (If e Switch)](https://github.com/peruvianit/corso-java-basico/wiki/Istruzioni-condizionali-(If-e-Switch))
 * Loop
 * Funzioni
