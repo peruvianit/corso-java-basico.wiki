@@ -14,3 +14,34 @@
 * [Istruzioni condizionali (If e switch)](https://github.com/peruvianit/corso-java-basico/wiki/Istruzioni-condizionali-(If-e-Switch))
 * [Istruzioni Loop (while, do while e for)](https://github.com/peruvianit/corso-java-basico/wiki/Istruzioni-Loop-(while,-do-while-e-for))
 * [Funzioni](https://github.com/peruvianit/corso-java-basico/wiki/Funzioni)
+
+`Seconda Parte - Programmazione orientata a oggetti`
+- Classe e Oggetti
+- Costruttori
+- L'incapsulamento
+- Metodos
+- Getter e setter
+- Metodos ToString e Hash
+- Modificatori di accesso
+- Ereditarietà
+- Polimorfismo
+- Sobrecarica di metodi
+- Attributi e metodi di classe (static)
+- Interfaccia
+
+`Terza Parte - Collezioni`
+- ArrayList
+- HashMap
+
+`Quarta Parte - Lavorare con i file`
+- Lettura
+- Scrittura
+- Lettura e scrittura mista
+- Altre operazioni con i file
+
+`Quinta Parte - Eccezioni`
+- Checked/unchecked
+- Blocco Try/Catch/Finally
+- throw
+- throws
+- Creazione eccezioni
