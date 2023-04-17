@@ -46,6 +46,7 @@ Ecco un elenco delle parole chiave riservate di **Java**:
 * long
 * native
 * new
+* null
 * package
 * private
 * protected
