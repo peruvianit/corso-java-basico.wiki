@@ -16,7 +16,7 @@
 * [Funzioni](https://github.com/peruvianit/corso-java-basico/wiki/Funzioni)
 
 `Seconda Parte - Programmazione orientata a oggetti`
-- Classe e Oggetti
+- [Classe ed Oggetti](https://github.com/peruvianit/corso-java-basico/wiki/Classe-ed-Oggetti)
 - Costruttori
 - L'incapsulamento
 - Metodos
