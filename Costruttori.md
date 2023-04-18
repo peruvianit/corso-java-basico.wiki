@@ -14,3 +14,43 @@ Veicolo  ferrari = new Veicolo ();
 ```
 
 Questo chiama il **costruttore** di Veicolo e crea un nuovo oggetto di quella **classe**.I vantaggi dell’uso dei costruttori sono che consentono di inizializzare gli oggetti con valori predefiniti. Inoltre, i costruttori possono essere utilizzati per eseguire altre operazioni di inizializzazione necessarie per l’oggetto.
+
+Esempio di costruttore in Java con la classe Veicolo:
+```java
+public class Veicolo {
+  private String tipo;
+  private String modello;
+  private int anno;
+
+  public Veicolo(String tipo, String modello, int anno) {
+    this.tipo = tipo;
+    this.modello = modello;
+    this.anno = anno;
+  }
+
+  public String getTipo() {
+    return tipo;
+  }
+
+  public void setTipo(String tipo) {
+    this.tipo = tipo;
+  }
+
+  public String getModello() {
+    return modello;
+  }
+
+  public void setModello(String modello) {
+    this.modello = modello;
+  }
+
+  public int getAnno() {
+    return anno;
+  }
+
+  public void setAnno(int anno) {
+    this.anno = anno;
+  }
+}
+```
+In questo esempio, la classe Veicolo ha tre variabili di istanza: tipo, modello e anno. Il **costruttore** della classe prende tre parametri: tipo, modello e anno. Quando viene creato un nuovo oggetto della classe Veicolo, il **costruttore** viene chiamato automaticamente e inizializza le variabili di istanza con i valori passati come parametri.
