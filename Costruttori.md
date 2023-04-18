@@ -18,37 +18,13 @@ Questo chiama il **costruttore** di Veicolo e crea un nuovo oggetto di quella **
 Esempio di costruttore in Java con la classe Veicolo:
 ```java
 public class Veicolo {
-  private String tipo;
-  private String modello;
-  private int anno;
+  String tipo;
+  String modello;
+  int anno;
 
   public Veicolo(String tipo, String modello, int anno) {
     this.tipo = tipo;
     this.modello = modello;
-    this.anno = anno;
-  }
-
-  public String getTipo() {
-    return tipo;
-  }
-
-  public void setTipo(String tipo) {
-    this.tipo = tipo;
-  }
-
-  public String getModello() {
-    return modello;
-  }
-
-  public void setModello(String modello) {
-    this.modello = modello;
-  }
-
-  public int getAnno() {
-    return anno;
-  }
-
-  public void setAnno(int anno) {
     this.anno = anno;
   }
 }
