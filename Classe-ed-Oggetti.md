@@ -13,3 +13,9 @@ class Veicolo{
 }
 ```
 Il nome della **classe** è il nome che si vuole assegnare alla **classe**. Le **variabili di istanza** sono le variabili che appartengono all’oggetto. I **costruttori** sono i metodi che vengono chiamati quando viene creato un nuovo oggetto. I **metodi** sono le funzioni che appartengono all’oggetto.
+
+Ci sono **quattro concetti** della programmazione orientata agli oggetti:
+* l'incapsulamento. 
+* l’ereditarietà.
+* il polimorfismo. 
+* l’astrazione. 
