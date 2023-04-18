@@ -17,10 +17,10 @@
 
 `Seconda Parte - Programmazione orientata a oggetti`
 - [Classe ed Oggetti](https://github.com/peruvianit/corso-java-basico/wiki/Classe-ed-Oggetti)
-- Costruttori
+- [Costruttori](https://github.com/peruvianit/corso-java-basico/wiki/Costruttori)
 - L'incapsulamento
 - Metodos
-- Getter e setter
+- [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
 - Metodos ToString e Hash
 - Modificatori di accesso
 - Ereditarietà
