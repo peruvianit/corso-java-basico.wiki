@@ -1,6 +1,6 @@
 In **Java**, una **classe** è un modello o un prototipo che definisce le variabili e i metodi comuni a tutti gli oggetti di quella classe. Un **oggetto è un’istanza di una classe**.
 
-Ad esempio, se si ha una classe “Automobile”, si possono creare oggetti “Ferrari”, “Lamborghini”, ecc. che condividono le stesse variabili e i metodi definiti nella **classe** “Automobile”.
+Ad esempio, se si ha una classe “Veicolo”, si possono creare oggetti “Ferrari”, “Lamborghini”, ecc. che condividono le stesse variabili e i metodi definiti nella **classe** “Veicolo”.
 
 La sintassi per la definizione di una **classe** è la seguente:
 ```java
