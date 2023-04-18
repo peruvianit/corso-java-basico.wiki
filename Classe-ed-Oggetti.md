@@ -6,7 +6,7 @@ Ad esempio, se si ha una classe “Veicolo”, si possono creare oggetti “Ferr
 
 La sintassi per la definizione di una **classe** è la seguente:
 ```java
-class nome_della_classe {
+class Veicolo{
   // variabili di istanza
   // costruttori
   // metodi
