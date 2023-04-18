@@ -2,13 +2,6 @@ Le **classi Wrapper** in Java sono classi che consentono di incapsulare i [Tipi 
 
 In Java, le classi **Wrapper** possono essere utilizzate per valorizzare **null**. Ad esempio, se si utilizza il tipo di dato primitivo int e si vuole assegnare un valore nullo a una variabile di questo tipo, non è possibile farlo. Tuttavia, se si utilizza la classe **Wrapper** **Integer** al posto del tipo di dato primitivo **int**, è possibile assegnare un valore nullo alla variabile.
 
-Ecco una lista delle classi Wrapper in Java:
+# Gerarchia di classi Wrapper:
 
-* Integer
-* Long
-* Short
-* Byte
-* Float
-* Double
-* Character
-* Boolean
+![Gerarchia di Classi Wrapper](https://github.com/peruvianit/corso-java-basico/blob/main/wiki/class-wrapper-00.jpg)
