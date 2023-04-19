@@ -29,4 +29,4 @@ veicoli.append(", Moto");
 veicoli.append(", Bici");
 System.out.println(veicoli);
 ```
-Questo codice crea un nuovo oggetto **StringBuilder** e lo usa per creare una **stringa** contenente informazioni sui veicoli che include auto, moto e bici. Il metodo append() viene utilizzato per aggiungere ciascun veicolo alla stringa.
+Questo codice crea un nuovo oggetto **StringBuilder** e lo usa per creare una **stringa** contenente informazioni sui veicoli che include auto, moto e bici. Il metodo **append()** viene utilizzato per aggiungere ciascun veicolo alla stringa.
