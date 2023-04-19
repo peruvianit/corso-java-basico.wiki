@@ -8,7 +8,7 @@ In **Java** esistono quattro diversi tipi di modificatori di accesso:
 <br>
 
 | Modificatore di accesso        | Classe| Package | Sottoclasse | Pubblico 
-|--------------|-----------|------------|-----------|------------|
+|--------------|:---------:|:----------:|:---------:|:----------:|
 | Privato | Si | No | No| No |
 | Predefinito| Si | Si | No| No |
 | Protetto | Si | Si | Si | No |
