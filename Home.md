@@ -22,7 +22,7 @@
 - [Metodi](https://github.com/peruvianit/corso-java-basico/wiki/Metodi)
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
 - [Metodos toString e hash](https://github.com/peruvianit/corso-java-basico/wiki/Metodos-toString()-e-hash())
-- Modificatori di accesso
+- [Modificatori di accesso](https://github.com/peruvianit/corso-java-basico/wiki/Modificatori-di-accesso)
 - Ereditarietà
 - Polimorfismo
 - Sobrecarica di metodi
