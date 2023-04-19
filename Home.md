@@ -21,7 +21,7 @@
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - Metodos
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
-- [Metodos toString e hash](https://github.com/peruvianit/corso-java-basico/wiki/Metodos-ToString-e-Hash)
+- [Metodos toString e hash](https://github.com/peruvianit/corso-java-basico/wiki/Metodos-toString()-e-hash())
 - Modificatori di accesso
 - Ereditarietà
 - Polimorfismo
