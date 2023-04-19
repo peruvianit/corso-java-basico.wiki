@@ -4,9 +4,9 @@ Le **variabili** locali sono dichiarate all’interno di un metodo e sono utiliz
 
 In Java, le **variabili** devono essere dichiarate in formato **“lowerCamelCase”**. Questo significa che il nome della **variabile** deve iniziare con una lettera minuscola e le parole successive devono iniziare con una lettera maiuscola. Ad esempio:
 ```java
-int miaVariabile;
-String nomeCompleto;
-double tassoInteresse;
+String marca;
+String modello;
+int annoDiProduzione;
 ```
 
 In Java, ci sono alcuni caratteri che non sono permessi quando si dichiarano le **variabili**. Ad esempio, non è possibile utilizzare spazi o caratteri speciali come punti interrogativi o asterischi nei nomi delle variabili.
@@ -15,61 +15,18 @@ Il nome della **variabile** deve iniziare con una lettera minuscola o una letter
 
 Ecco un elenco delle parole chiave riservate di **Java**:
 
-* abstract
-* assert
-* boolean
-* break
-* byte
-* case
-* catch
-* char
-* class
-* const
-* continue
-* default
-* do
-* double
-* else
-* enum
-* extends
-* final
-* finally
-* float
-* for
-* goto
-* if
-* implements
-* import
-* instanceof
-* int
-* interface
-* long
-* native
-* new
-* null
-* package
-* private
-* protected
-* public
-* return
-* short
-* static
-* strictfp
-* super
-* switch
-* synchronized
-* this
-* throw
-* throws
-* transient
-* try
-* void
-* volatile
-* while
-
+|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|
+|:-------------:|:----------:|:-----------:|:-------------:|:----------:|:-----------:|:-------------:|:----------:|:-----------:|
+| abstract | assert | boolean | break | byte | case | catch | char | class | 
+| const | continue | default | do | double | else | enum | extends | final |
+| finally | float | for | goto | if | implements | import | instanceof | int |
+| interface | long | native | new | null | package | private | protected | public |
+| return | short | static | strictfp | super | switch | synchronized | this | throw |
+| throws | transient | try | void | volatile| while 
+  
 alcuni consigli per scegliere un buon nome per una variabile in **Java**:
 
-* Usa nomi descrittivi e significativi che riflettano il contenuto della variabile.
+* Usa nomi descrittivi e significativi che riflettano il contenuto della **variabile**.
 * Usa nomi che siano facili da leggere e pronunciare.
 * Usa la convenzione di denominazione Java: il nome della variabile dovrebbe iniziare con una lettera minuscola e le parole successive dovrebbero iniziare con una lettera maiuscola **(notazione lowerCamelCase)**.
 * Evita di usare parole chiave riservate di Java come nomi di variabili.
