@@ -18,15 +18,15 @@
 `Seconda Parte - Programmazione orientata a oggetti`
 - [Classe ed Oggetti](https://github.com/peruvianit/corso-java-basico/wiki/Classe-ed-Oggetti)
 - [Costruttori](https://github.com/peruvianit/corso-java-basico/wiki/Costruttori)
-- [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
-- [Metodi](https://github.com/peruvianit/corso-java-basico/wiki/Metodi)
+- Attributi e metodi di classe (static)
+- [Metodi di istanza e classe](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-di-istanza-e-classe)
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
 - [Metodos toString e hash](https://github.com/peruvianit/corso-java-basico/wiki/Metodos-toString()-e-hash())
 - [Modificatori di accesso](https://github.com/peruvianit/corso-java-basico/wiki/Modificatori-di-accesso)
+- [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - Ereditarietà
 - Polimorfismo
 - Sobrecarica di metodi
-- Attributi e metodi di classe (static)
 - Interfaccia
 
 `Terza Parte - Collezioni`
