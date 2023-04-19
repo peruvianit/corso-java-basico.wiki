@@ -18,7 +18,7 @@
 `Seconda Parte - Programmazione orientata a oggetti`
 - [Classe ed Oggetti](https://github.com/peruvianit/corso-java-basico/wiki/Classe-ed-Oggetti)
 - [Costruttori](https://github.com/peruvianit/corso-java-basico/wiki/Costruttori)
-- Attributi e metodi
+- [Attributi e metodi](https://github.com/peruvianit/corso-java-basico/wiki/Attributi-e-metodi)
 - [Metodi di istanza e classe](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-di-istanza-e-classe)
 - [Modificatori di accesso](https://github.com/peruvianit/corso-java-basico/wiki/Modificatori-di-accesso)
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
