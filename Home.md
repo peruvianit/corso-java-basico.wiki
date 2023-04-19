@@ -20,9 +20,9 @@
 - [Costruttori](https://github.com/peruvianit/corso-java-basico/wiki/Costruttori)
 - Attributi e metodi
 - [Metodi di istanza e classe](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-di-istanza-e-classe)
+- [Modificatori di accesso](https://github.com/peruvianit/corso-java-basico/wiki/Modificatori-di-accesso)
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
 - [Metodi toString() e hash()](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-toString()-e-hash())
-- [Modificatori di accesso](https://github.com/peruvianit/corso-java-basico/wiki/Modificatori-di-accesso)
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - Ereditarietà
 - Polimorfismo
