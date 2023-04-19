@@ -24,7 +24,7 @@
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
 - [Metodi toString() e hash()](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-toString()-e-hash())
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
-- [Ereditariet%C3%A0](https://github.com/peruvianit/corso-java-basico/wiki/Ereditariet%C3%A0)
+- [Ereditarietà](https://github.com/peruvianit/corso-java-basico/wiki/Ereditarietà)
 - Polimorfismo
 - Sovraccarica di metodi
 - Interfaccia
