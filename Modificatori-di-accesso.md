@@ -4,6 +4,18 @@ In **Java** esistono quattro diversi tipi di modificatori di accesso:
 * **Predefinito (default)**: un membro senza modificatore di accesso è anche noto come package-private.
 * **Protetto (protected)**: un membro protetto è accessibile all’interno di tutte le classi dello stesso pacchetto e delle sottoclassi degli altri pacchetti.
 * **Pubblico (public)**: un membro pubblico è accessibile ovunque.
+
+<br>
+
+| Modificatore di accesso        | Classe| Package | Sottoclasse | Pubblico 
+|--------------|-----------|------------|-----------|------------|
+| Privato | Si | No | No| No |
+| Predefinito| Si | Si | No| No |
+| Protetto | Si | Si | Si | No |
+| Pubblico | Si | Si |Si | Si |
+
+<br>
+
 ```java
 public class Veicolo {
 
