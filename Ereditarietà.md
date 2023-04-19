@@ -1,0 +1,72 @@
+**L’ereditarietà** in **Java** è un meccanismo che permette di definire una nuova classe basata su una classe esistente. <ins>La nuova classe eredita tutti i campi e i metodi della classe esistente e può aggiungere i propri campi e metodi</ins>.\
+**L’ereditarietà** viene realizzata tramite la parola chiave **“extends”** seguita dal nome della classe nella dichiarazione della classe.
+
+Per esempio, la classe Veicolo potrebbe essere definita come una classe base per tutte le classi di veicoli come Auto, Moto, Bicicletta ecc. La classe Veicolo potrebbe contenere i campi e i metodi comuni a tutti i veicoli come il numero di ruote, la velocità massima, il peso ecc. Le classi derivate come Auto o Moto possono ereditare questi campi e metodi e aggiungere i propri campi e metodi specifici.
+
+Esempio di come si può utilizzare l’ereditarietà per la classe Veicolo:
+```java
+public class Veicolo {
+    private int numeroRuote;
+    private int velocitaMassima;
+    private int peso;
+
+    public Veicolo(int numeroRuote, int velocitaMassima, int peso) {
+        this.numeroRuote = numeroRuote;
+        this.velocitaMassima = velocitaMassima;
+        this.peso = peso;
+    }
+
+    public int getNumeroRuote() {
+        return numeroRuote;
+    }
+
+    public void setNumeroRuote(int numeroRuote) {
+        this.numeroRuote = numeroRuote;
+    }
+
+    public int getVelocitaMassima() {
+        return velocitaMassima;
+    }
+
+    public void setVelocitaMassima(int velocitaMassima) {
+        this.velocitaMassima = velocitaMassima;
+    }
+
+    public int getPeso() {
+        return peso;
+    }
+
+    public void setPeso(int peso) {
+        this.peso = peso;
+    }
+}
+
+public class Auto extends Veicolo {
+    private String marca;
+    private String modello;
+
+    public Auto(int numeroRuote, int velocitaMassima, int peso, String marca, String modello) {
+        super(numeroRuote, velocitaMassima, peso);
+        this.marca = marca;
+        this.modello = modello;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+
+    public String getModello() {
+        return modello;
+    }
+
+    public void setModello(String modello) {
+        this.modello = modello;
+    }
+}
+```
+
+Nell’esempio sopra la classe Auto eredita tutti i campi e i metodi della classe Veicolo e aggiunge due nuovi campi: marca e modello.
