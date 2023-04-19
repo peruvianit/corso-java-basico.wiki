@@ -26,7 +26,7 @@
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - Ereditarietà
 - Polimorfismo
-- Sobrecarica di metodi
+- Sovraccarica di metodi
 - Interfaccia
 
 `Terza Parte - Collezioni`
