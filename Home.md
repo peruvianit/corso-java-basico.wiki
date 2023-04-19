@@ -21,7 +21,7 @@
 - Attributi e metodi
 - [Metodi di istanza e classe](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-di-istanza-e-classe)
 - [Getter e Setter](https://github.com/peruvianit/corso-java-basico/wiki/Getter-e-Setter)
-- [Metodos toString e hash](https://github.com/peruvianit/corso-java-basico/wiki/Metodos-toString()-e-hash())
+- [Metodi toString() e hash()](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-toString()-e-hash())
 - [Modificatori di accesso](https://github.com/peruvianit/corso-java-basico/wiki/Modificatori-di-accesso)
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - Ereditarietà
