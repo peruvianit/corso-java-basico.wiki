@@ -14,3 +14,19 @@ Ecco alcuni dei metodi della classe **String** in Java:
 * **indexOf(String str)**: restituisce l’indice della prima occorrenza della sottostringa specificata all’interno di questa stringa. Se la sottostringa non è presente, il metodo restituisce -1
 * **substring(int beginIndex)**: restituisce una sottostringa di questa stringa che inizia con l’indice specificato e si estende fino alla fine della stringa
 * **substring(int beginIndex, int endIndex)**: restituisce una sottostringa di questa stringa che inizia all’indice specificato e si estende fino all’indice specificato
+
+***
+
+> La classe **StringBuilder** è utilizzata invece della classe **String** quando si desidera creare una stringa modificabile. La classe **String** è immutabile in **Java**, il che significa che una volta creata non può essere modificata. Quando si concatenano due stringhe **Java**, viene creato un nuovo oggetto **String** nel pool delle stringhe.
+> D’altra parte, la classe **StringBuilder** è mutabile in **Java** e rappresenta una sequenza modificabile di caratteri. Ciò significa che è possibile modificare il contenuto di un oggetto **StringBuilder** dopo la sua creazione.
+>Inoltre, la classe **StringBuilder** è più efficiente della classe **String** quando si tratta di concatenare molte stringhe insieme. Ciò è dovuto al fatto che la classe **StringBuilder** non crea un nuovo oggetto ogni volta che viene concatenata una nuova stringa.
+
+Esempio di utilizzo della classe **StringBuilder** per creare una stringa contenente informazioni sui veicoli:
+```java
+StringBuilder veicoli = new StringBuilder();
+veicoli.append("Auto");
+veicoli.append(", Moto");
+veicoli.append(", Bici");
+System.out.println(veicoli);
+```
+Questo codice crea un nuovo oggetto **StringBuilder** e lo usa per creare una **stringa** contenente informazioni sui veicoli che include auto, moto e bici. Il metodo append() viene utilizzato per aggiungere ciascun veicolo alla stringa.
