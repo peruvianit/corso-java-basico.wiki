@@ -50,14 +50,6 @@ Per verificare se una chiave è presente nel **TreeMap**, è possibile utilizzar
 ```java
 boolean presente = map.containsKey("chiaveUno");
 ```
-
-## Le differenze principali tra HashMap e TreeMap sono le seguenti:
-
-L’**HashMap** è una tabella hash che non mantiene alcun ordine degli elementi, mentre il **TreeMap** è un albero rosso-nero che mantiene gli elementi ordinati in base alla chiave.\
-L’**HashMap** è generalmente più veloce del **TreeMap** per le operazioni di inserimento e ricerca, ma il **TreeMap** è più veloce per le operazioni di iterazione e ordinamento degli elementi.
-L’**HashMap** consente chiavi e valori nulli, mentre il **TreeMap** non consente chiavi nulli ma consente valori nulli.
-In generale, se si desidera una mappa veloce per le operazioni di inserimento e ricerca e non è necessario mantenere gli elementi ordinati, l’**HashMap*** è la scelta migliore. Se invece si desidera mantenere gli elementi ordinati in base alla chiave o eseguire operazioni di iterazione sugli elementi, il **TreeMap** è la scelta migliore.
-
 # LinkedHashMap
 
 Per utilizzare l’oggetto **LinkedHashMap** di Java, è necessario creare un’istanza della classe **LinkedHashMap** e specificare il tipo di chiave e valore che si desidera utilizzare. Ad esempio:
@@ -83,3 +75,11 @@ Per verificare se una chiave è presente nel **LinkedHashMap**, è possibile uti
 ```java
 boolean presente = map.containsKey("chiaveUno");
 ```
+
+## Differenze principali tra HashMap, TreeMap e LinkedHashMap
+
+Caratteristica | HashMap | TreeMap | LinkedHashMap
+-- | -- | -- | --
+Ordine degli elementi | Nessun ordine | Ordinati in base alla chiave | Inseriti nell’ordine
+Velocità di inserimento e ricerca | Veloce | Più lento di HashMap ma più veloce di LinkedHashMap | Veloce
+Velocità di iterazione sugli elementi | Più veloce di TreeMap e LinkedHashMap | Più veloce di HashMap e LinkedHashMap | Più lento di HashMap ma più veloce di TreeMap
