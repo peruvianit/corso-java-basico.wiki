@@ -1,4 +1,6 @@
-**Un’interfaccia** in **Java** è un insieme di nomi di metodi astratti che possono essere implementati su più classi. Ogni classe che implementa **l’interfaccia** definisce i metodi in modo diverso dalle altre classi che implementano la stessa **interfaccia**. Le **interfacce** non possono essere usate per creare oggetti, sono classi astratte con metodi senza corpo.
+**Un’interfaccia** in Java è un insieme di nomi di metodi astratti che possono essere implementati su più classi. Per dichiarare una classe che implementa **un’interfaccia** in Java, si utilizza la parola chiave **implements**. **L'interfacce** sono utilizzate per definire un contratto tra le classi che le implementano. Ogni classe che implementa **l’interfaccia** definisce i metodi in modo diverso dalle altre classi che implementano la stessa **interfaccia**. In altre parole, quando una classe implementa un’**interfaccia**, si impegna a fornire un’implementazione per tutti i metodi definiti nell’**interfaccia**.
+
+L'**interfacce** non possono essere usate per creare oggetti, sono classi astratte con metodi senza corpo.
 
 Esempio di come utilizzare **l’interfaccia** Veicolo:
 ```java
