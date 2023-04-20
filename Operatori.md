@@ -59,9 +59,10 @@ Nell’esempio sopra, la variabile “veicolo” viene inizializzata con il valo
 * != (diverso da)
 * \> (maggiore di)
 * < (minore di)
-* >= (maggiore o uguale a)
+* \>= (maggiore o uguale a)
 * <= (minore o uguale a)
-Gli **operatori di confronto** in Java sono utilizzati per confrontare due valori e restituire un valore** booleano (vero o falso)** che indica se il confronto è vero o falso. Esempi di operatori di confronto utilizzando come concetto i veicoli:
+
+Gli **operatori di confronto** in Java sono utilizzati per confrontare due valori e restituire un valore **booleano (vero o falso)** che indica se il confronto è vero o falso. Esempi di operatori di confronto utilizzando come concetto i veicoli:
 ```java
 // Uguaglianza
 String veicolo1 = "auto";
