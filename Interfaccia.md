@@ -43,3 +43,11 @@ public class Main {
 }
 ```
 In questo esempio, abbiamo definito **l’interfaccia** Veicolo con i metodi **accelera()** e **frena()**. Abbiamo poi creato due classi, Auto e Moto, che implementano l’interfaccia Veicolo. Ogni classe definisce i metodi in modo diverso, ma entrambe implementano i metodi definiti nell’interfaccia.
+
+# Differenze tra un'interfaccia e una classe astratta
+**L'interfacce** e le classi astratte sono entrambe utilizzate per definire un contratto tra le classi che le implementano. Tuttavia, ci sono alcune differenze tra le due:
+
+* Una classe astratta può fornire un’implementazione parziale dei metodi definiti al suo interno, mentre un’interfaccia non può fornire alcuna implementazione.
+* Una classe può estendere solo una classe astratta, ma può implementare più di un’interfaccia.
+* Una classe astratta può avere costruttori, mentre un’interfaccia non può.
+* In generale, si utilizza una classe astratta quando si vuole fornire un’implementazione di base per un insieme di classi correlate, mentre si utilizza un’interfaccia quando si vuole definire un contratto comune tra classi che non sono necessariamente correlate.
