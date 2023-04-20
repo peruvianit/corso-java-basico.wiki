@@ -16,7 +16,7 @@ Java definisce <ins>**8** tipi di dati primitivi</ins> che sono:
 In Java, le variabili vengono dichiarate specificando il tipo di dato della variabile e il nome della variabile. Ad esempio, per dichiarare una variabile di tipo intero chiamata “numero”, si può scrivere:
 
 ```java
-int numero;
+int numeroRuote;
 ```
 
 In questo modo si dichiara una variabile di tipo intero chiamata “numero” che può contenere un valore intero.
