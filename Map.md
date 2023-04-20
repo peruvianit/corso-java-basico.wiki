@@ -116,3 +116,12 @@ public class Veicolo {
 }
 ```
 In questo esempio abbiamo creato una classe Veicolo con tre attributi: marca, modello e anno. Abbiamo poi creato un oggetto **HashMap** di tipo <Integer, Veicolo> e inserito tre oggetti Veicolo con chiavi 1, 2 e 3. Infine abbiamo iterato l’**HashMap** utilizzando un ciclo for-each e stampato la chiave e il valore di ogni elemento.
+
+L’output dell’esempio è il seguente:
+
+```java
+Chiave: 1. Valore: Veicolo{marca='Fiat', modello='Panda', anno=2010}
+Chiave: 2. Valore: Veicolo{marca='Ford', modello='Fiesta', anno=2015}
+Chiave: 3. Valore: Veicolo{marca='Renault', modello='Clio', anno=2018}
+```
+Questo perché abbiamo stampato la chiave e il valore di ogni elemento dell’**HashMap** utilizzando un ciclo for-each.
