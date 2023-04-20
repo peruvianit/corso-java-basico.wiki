@@ -26,7 +26,7 @@
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - [Ereditarietà](https://github.com/peruvianit/corso-java-basico/wiki/Ereditarietà)
 - [Polimirfismo](https://github.com/peruvianit/corso-java-basico/wiki/polimorfismo)
-- Sovraccarica di metodi
+- [Sovraccarica di metodi](https://github.com/peruvianit/corso-java-basico/wiki/Sovraccarica-di-metodi)
 - Interfaccia
 
 `Terza Parte - Collezioni`
