@@ -70,3 +70,48 @@ public class Auto extends Veicolo {
 ```
 
 Nell’esempio sopra la classe Auto eredita tutti i campi e i metodi della classe Veicolo e aggiunge due nuovi campi: marca e modello.
+
+# Classe Astratta
+Una **classe astratta** è una classe che non può essere istanziata direttamente, ma può essere utilizzata come classe base per altre classi. Una classe astratta può contenere metodi astratti (senza implementazione) e metodi concreti (con implementazione).
+
+Esempio di utilizzo della classe astratta Veicolo:
+```java
+abstract class Veicolo {
+    private String targa;
+    private String marca;
+    private String modello;
+
+    public Veicolo(String targa, String marca, String modello) {
+        this.targa = targa;
+        this.marca = marca;
+        this.modello = modello;
+    }
+
+    public String getTarga() {
+        return targa;
+    }
+
+    public void setTarga(String targa) {
+        this.targa = targa;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+
+    public String getModello() {
+        return modello;
+    }
+
+    public void setModello(String modello) {
+        this.modello = modello;
+    }
+
+    public abstract void accelera();
+}
+```
+In questo esempio, abbiamo definito la **classe astratta** Veicolo, che contiene i campi dati targa, marca e modello, nonché i relativi metodi getter e setter. <ins>Inoltre, abbiamo definito il metodo astratto accelera(), che deve essere implementato dalle sottoclassi</ins>.
