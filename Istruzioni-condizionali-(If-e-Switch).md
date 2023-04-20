@@ -8,46 +8,36 @@ Esempio di utilizzo delle istruzioni condizionali in **Java**:
 
 # Istruzione : if
 ```java
-    int x = 5;
-    if (x > 5) {
-      System.out.println("x è maggiore di 5");
+    int velocita = 100;
+    if (velocita  > 100) {
+      System.out.println("Attenzione! Stai superando il limite di velocità.");
     } else {
-      System.out.println("x è minore o uguale a 5");
+      System.out.println("Stai rispettando il limite di velocità.");
     }
 ```
-Nell’esempio sopra, l’istruzione **if** viene utilizzata per controllare se la variabile x è maggiore di 5. Se la condizione è vera, viene stampato “x è maggiore di 5”, altrimenti viene stampato “x è minore o uguale a 5”.
+Nell’esempio sopra, l’istruzione **if** viene utilizzata per controllare se la variabile velocita è maggiore di 100. Se la condizione è vera, viene stampato “Attenzione! Stai superando il limite di velocità.”, altrimenti viene stampato “Stai rispettando il limite di velocità.”.
 
 # Istruzione : switch
 ```java
 
-    int day = 2;
-    switch (day) {
-      case 1:
-        System.out.println("Lunedì");
-        break;
-      case 2:
-        System.out.println("Martedì");
-        break;
-      case 3:
-        System.out.println("Mercoledì");
-        break;
-      case 4:
-        System.out.println("Giovedì");
-        break;
-      case 5:
-        System.out.println("Venerdì");
-        break;
-      case 6:
-        System.out.println("Sabato");
-        break;
-      case 7:
-        System.out.println("Domenica");
-        break;
-      default:
-        System.out.println("Valore non valido");
+    int velocita = 80;
+
+    switch (velocita) {
+        case 0:
+            System.out.println("Il veicolo è fermo.");
+            break;
+        case 20:
+            System.out.println("Il veicolo sta andando a 20 km/h.");
+            break;
+        case 50:
+            System.out.println("Il veicolo sta andando a 50 km/h.");
+            break;
+        case 80:
+            System.out.println("Il veicolo sta andando a 80 km/h.");
+            break;
+        default:
+            System.out.println("Il veicolo sta andando a una velocità diversa.");
     }
-  }
-}
 ```
 
 L’istruzione **switch** invece viene utilizzata per selezionare uno dei tanti blocchi di codice da eseguire in base al valore della variabile day. In questo caso, se il valore della variabile day è uguale a 5, viene stampato “Martedì”.
@@ -67,9 +57,8 @@ Se la condizione è vera, viene assegnato il valore dell’espressione1 alla var
 Ad esempio:
 
 ```java
-int x = 10;
-String risultato = (x > 5) ? "x è maggiore di 5" : "x è minore o uguale a 5";
-System.out.println(risultato);
+String tipoVeicolo = "auto";
+int numeroRuote = tipoVeicolo.equals("moto") ? 2 : 4;
 ```
 
-In questo esempio, se la variabile x è maggiore di 5, viene assegnata la stringa “x è maggiore di 5” alla variabile risultato, altrimenti viene assegnata la stringa “x è minore o uguale a 5”.
+In questo esempio, se il tipo di veicolo è “moto”, la variabile numeroRuote viene impostata su 2, altrimenti viene impostata su 4
