@@ -7,8 +7,15 @@ tipo_di_dato nome_del_metodo (lista_di_parametri) {
   return valore_di_ritorno;
 }
 ```
-
 Il <ins>tipo di dato indica il tipo di valore che il metodo restituisce</ins>. Il **nome del metodo** è il nome che si vuole assegnare al metodo. La **lista di parametri** è l’elenco dei parametri che il metodo accetta. Il blocco di codice è il codice che viene eseguito quando il metodo viene chiamato. Il **valore di ritorno** è il valore che il metodo restituisce.
+
+Esempio di funzione:
+```java
+public void accelera(double incrementoVelocita) {
+    velocita += incrementoVelocita;
+}
+```
+In questo esempio il metodo “accelera” che accetta un parametro “incrementoVelocita” e aumenta la velocità del veicolo di tale valore.
 
 Ci sono diversi vantaggi nell’utilizzo di funzioni in **Java**:
 
