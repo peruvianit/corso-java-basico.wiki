@@ -30,7 +30,7 @@
 - [Interfaccia](https://github.com/peruvianit/corso-java-basico/wiki/Interfaccia)
 
 `Terza Parte - Collezioni`
-- ArrayList
+- [ArrayList](https://github.com/peruvianit/corso-java-basico/wiki/ArrayList)
 - HashMap
 
 `Quarta Parte - Lavorare con i file`
