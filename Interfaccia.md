@@ -1,0 +1,43 @@
+**Un’interfaccia** in **Java** è un insieme di nomi di metodi astratti che possono essere implementati su più classi. Ogni classe che implementa **l’interfaccia** definisce i metodi in modo diverso dalle altre classi che implementano la stessa **interfaccia**. Le **interfacce** non possono essere usate per creare oggetti, sono classi astratte con metodi senza corpo.
+
+Esempio di come utilizzare **l’interfaccia** Veicolo:
+```java
+interface Veicolo {
+    void accelera();
+    void frena();
+}
+
+class Auto implements Veicolo {
+    public void accelera() {
+        System.out.println("L'auto accelera.");
+    }
+
+    public void frena() {
+        System.out.println("L'auto frena.");
+    }
+}
+
+class Moto implements Veicolo {
+    public void accelera() {
+        System.out.println("La moto accelera.");
+    }
+
+    public void frena() {
+        System.out.println("La moto frena.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Auto auto = new Auto();
+        Moto moto = new Moto();
+
+        auto.accelera();
+        auto.frena();
+
+        moto.accelera();
+        moto.frena();
+    }
+}
+```
+In questo esempio, abbiamo definito **l’interfaccia** Veicolo con i metodi **accelera()** e **frena()**. Abbiamo poi creato due classi, Auto e Moto, che implementano l’interfaccia Veicolo. Ogni classe definisce i metodi in modo diverso, ma entrambe implementano i metodi definiti nell’interfaccia.
