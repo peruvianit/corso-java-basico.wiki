@@ -18,6 +18,6 @@ public class InputExample {
 }
 ```
 
-In questo esempio, abbiamo creato una classe chiamata “InputExample” che utilizza la classe “Scanner” per leggere un intero e una stringa dalla tastiera.
+In questo esempio, abbiamo creato una classe chiamata “InputExample” che utilizza la classe **“Scanner”** per leggere un intero e una stringa dalla tastiera.
 
-Il metodo “nextInt()” della classe “Scanner” viene utilizzato per leggere l’intero dalla tastiera, mentre il metodo “next()” viene utilizzato per leggere la stringa.
+Il metodo “nextInt()” della classe **“Scanner”** viene utilizzato per leggere l’intero dalla tastiera, mentre il metodo “next()” viene utilizzato per leggere la stringa.
