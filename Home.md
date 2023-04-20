@@ -31,7 +31,7 @@
 
 `Terza Parte - Collezioni`
 - [ArrayList](https://github.com/peruvianit/corso-java-basico/wiki/ArrayList)
-- Map
+- [Map](https://github.com/peruvianit/corso-java-basico/wiki/Map)
 
 `Quarta Parte - Lavorare con i file`
 - Lettura
