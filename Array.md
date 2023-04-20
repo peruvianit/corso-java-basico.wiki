@@ -14,3 +14,31 @@ Per accedere al valore di un elemento dell’**array**, devi utilizzare l’indi
 ```java
 int primoNumero = numeri[0];
 ```
+
+# Array Bidimensionale
+
+Un **array bidimensionale** in Java è un array che contiene altri array. In altre parole, è una matrice di elementi dello stesso tipo. Ad esempio, un **array bidimensionale** di interi può essere creato nel seguente modo:
+```java
+int[][] numeri = new int[3][3];
+```
+
+In questo caso abbiamo creato un **array bidimensionale** di interi chiamato “numeri” che contiene 9 elementi nulli (cioè non inizializzati). Per assegnare valori agli elementi dell’array, dovresti creare un nuovo oggetto per ogni elemento e assegnarlo all’array. Ad esempio:
+
+```java
+numeri[0][0] = 1;
+numeri[0][1] = 2;
+numeri[0][2] = 3;
+numeri[1][0] = 4;
+numeri[1][1] = 5;
+numeri[1][2] = 6;
+numeri[2][0] = 7;
+numeri[2][1] = 8;
+numeri[2][2] = 9;
+```
+In questo caso abbiamo assegnato valori agli elementi dell’array corrispondenti.
+
+| | [0] | [1] | [2] |
+|---|:-:|:-:|:-:|
+|numeri[0]|1 | 2| 3 |
+|numeri[1]|4 | 5 | 6 |
+|numeri[2]| 7 | 8 | 9 |
