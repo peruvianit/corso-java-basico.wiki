@@ -61,4 +61,4 @@ String tipoVeicolo = "auto";
 int numeroRuote = tipoVeicolo.equals("moto") ? 2 : 4;
 ```
 
-In questo esempio, se il tipo di veicolo è “moto”, la variabile numeroRuote viene impostata su 2, altrimenti viene impostata su 4
+In questo esempio, se il tipo di veicolo è “moto”, la variabile numeroRuote viene impostata su 2, altrimenti viene impostata su 4.
