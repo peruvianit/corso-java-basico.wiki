@@ -25,7 +25,7 @@
 - [Metodi toString() e hash()](https://github.com/peruvianit/corso-java-basico/wiki/Metodi-toString()-e-hash())
 - [L'incapsulamento](https://github.com/peruvianit/corso-java-basico/wiki/L'incapsulamento)
 - [Ereditarietà](https://github.com/peruvianit/corso-java-basico/wiki/Ereditarietà)
-- Polimorfismo
+- [Polimirfismo](https://github.com/peruvianit/corso-java-basico/wiki/polimorfismo)
 - Sovraccarica di metodi
 - Interfaccia
 
