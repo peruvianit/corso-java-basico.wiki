@@ -128,4 +128,4 @@ boolean risultato2 = modello.equals("Panda") || anno > 2020; // true
 // NOT logico
 boolean risultato3 = !marca.equals("Ford"); // true
 ```
-Nell’esempio sopra, gli operatori logici **“&&”, “||” e “!”** vengono utilizzati per combinare le espressioni booleane corrispondenti e restituire un valore booleano che indica se la combinazione è vera o falsa.
+Nell’esempio sopra, gli operatori logici **“&&”**, **“\|\|”** e **“\!”** vengono utilizzati per combinare le espressioni booleane corrispondenti e restituire un valore booleano che indica se la combinazione è vera o falsa.
