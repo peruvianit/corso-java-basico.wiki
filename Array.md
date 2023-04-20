@@ -42,3 +42,28 @@ In questo caso abbiamo assegnato valori agli elementi dell’array corrispondent
 |numeri[0]|1 | 2| 3 |
 |numeri[1]|4 | 5 | 6 |
 |numeri[2]| 7 | 8 | 9 |
+
+# Inizializzazione
+Ci sono diversi modi per **inizializzare** un array. Alcuni esempi:
+
+* Dichiarare e inizializzare un array di una singola dimensione:
+```java
+int[] numeri = {1, 2, 3, 4, 5};
+```
+
+* Dichiarare e inizializzare un array multidimensionale:
+```java
+int[][] numeri = {{1, 2}, {3, 4}, {5, 6}};
+```
+
+* Dichiarare un array di una singola dimensione e inizializzarlo successivamente:
+```java
+int[] numeri;
+numeri = new int[]{1, 2, 3, 4, 5};
+```
+
+* Dichiarare un array multidimensionale e inizializzarlo successivamente:
+```java
+int[][] numeri;
+numeri = new int[][]{{1, 2}, {3, 4}, {5, 6}};
+```
