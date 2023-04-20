@@ -95,7 +95,37 @@ int postiDisponibili2 = 12;
 boolean minoreOuguale = postiDisponibili1 <= postiDisponibili2; // true
 Nell’esempio sopra, gli operatori di confronto “==”, “!=”, “>”, “<”, “>=” e “<=” vengono utilizzati per confrontare i valori delle variabili corrispondenti e restituire un valore booleano che indica se il confronto è vero o falso.
 ```
-**Operatori logici**:
+# Operatori logici
 * && (AND logico)
 * || (OR logico)
 * ! (NOT logico)
+
+Gli **operatori logici** in Java sono utilizzati per combinare due o più espressioni booleane e restituire un valore **booleano (vero o falso)** che indica se la combinazione è vera o falsa. Esempi di operatori logici utilizzando come concetto i veicoli:
+
+| Operatore | Descrizione | Valore 1 | Valore 2 | Risultato |
+|:---------:|-----------|:---------:|:---------:|:---------:|
+| **&&**| AND logico | true | true | true |
+| **&&**| AND logico | false | true | false |
+| **&&**| AND logico | true | false | false |
+| **&&**| AND logico | false | false | false |
+| **\|\|**| OR logico | true | true | true |
+| **\|\|**| OR logico | true | false | true |
+| **\|\|**| OR logico | false | true | true |
+| **\|\|**| OR logico | false | false | false |
+| **!**| NOT logico | true |  | false |
+| **!**| NOT logico | false |  | true |
+
+```java
+// AND logico
+String marca = "Fiat";
+int anno = 2010;
+boolean risultato = marca.equals("Fiat") && anno > 2000; // true
+
+// OR logico
+String modello = "Panda";
+boolean risultato2 = modello.equals("Panda") || anno > 2020; // true
+
+// NOT logico
+boolean risultato3 = !marca.equals("Ford"); // true
+```
+Nell’esempio sopra, gli operatori logici “&&”, “||” e “!” vengono utilizzati per combinare le espressioni booleane corrispondenti e restituire un valore booleano che indica se la combinazione è vera o falsa.
