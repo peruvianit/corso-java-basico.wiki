@@ -83,3 +83,36 @@ Caratteristica | HashMap | TreeMap | LinkedHashMap
 Ordine degli elementi | Nessun ordine | Ordinati in base alla chiave | Inseriti nell’ordine
 Velocità di inserimento e ricerca | Veloce | Più lento di HashMap ma più veloce di LinkedHashMap | Veloce
 Velocità di iterazione sugli elementi | Più veloce di TreeMap e LinkedHashMap | Più veloce di HashMap e LinkedHashMap | Più lento di HashMap ma più veloce di TreeMap
+
+# Iterazione
+
+Esempio di iterazione di un **HashMap** in Java utilizzando come contesto una classe Veicolo:
+
+```java
+import java.util.HashMap;
+import java.util.Map;
+
+public class Veicolo {
+    private String marca;
+    private String modello;
+    private int anno;
+
+    public Veicolo(String marca, String modello, int anno) {
+        this.marca = marca;
+        this.modello = modello;
+        this.anno = anno;
+    }
+
+    public static void main(String[] args) {
+        Map<Integer, Veicolo> veicoli = new HashMap<>();
+        veicoli.put(1, new Veicolo("Fiat", "Panda", 2010));
+        veicoli.put(2, new Veicolo("Ford", "Fiesta", 2015));
+        veicoli.put(3, new Veicolo("Renault", "Clio", 2018));
+
+        for (Map.Entry<Integer, Veicolo> entry : veicoli.entrySet()) {
+            System.out.println("Chiave: " + entry.getKey() + ". Valore: " + entry.getValue());
+        }
+    }
+}
+```
+In questo esempio abbiamo creato una classe Veicolo con tre attributi: marca, modello e anno. Abbiamo poi creato un oggetto **HashMap** di tipo <Integer, Veicolo> e inserito tre oggetti Veicolo con chiavi 1, 2 e 3. Infine abbiamo iterato l’**HashMap** utilizzando un ciclo for-each e stampato la chiave e il valore di ogni elemento.
