@@ -12,17 +12,17 @@ In questo esempio, abbiamo creato una classe chiamata **“HelloWorld”** che c
 
 All’interno del metodo “main”, abbiamo utilizzato il metodo “**println**” della classe “**System**” per stampare la stringa **“Hello, World!”** sulla console.
 
-Il comando **System.out.print()** è un metodo di **Java** che consente di stampare un output sulla console. Questo metodo può gestire i caratteri **speciali** e **gli emoticonos** in modo corretto se si utilizza la codifica **UTF-8**.
+Il comando **System.out.print()** è un metodo di **Java** che consente di stampare un output sulla console. Questo metodo può gestire i caratteri **speciali** e **le emoticons** in modo corretto se si utilizza la codifica **UTF-8**.
 
-La codifica **UTF-8** è una codifica di caratteri Unicode che utilizza da 1 a 4 byte per rappresentare ogni carattere. Ciò significa che può rappresentare tutti i caratteri **Unicode**, inclusi quelli speciali e gli emoticonos.
+La codifica **UTF-8** è una codifica di caratteri Unicode che utilizza da 1 a 4 byte per rappresentare ogni carattere. Ciò significa che può rappresentare tutti i caratteri **Unicode**, inclusi quelli speciali e le emoticons.
 
-Per esempio, se si vuole stampare un emoticono come 😊, si può scrivere il seguente codice:
+Per esempio, se si vuole stampare un emoticon come 😊, si può scrivere il seguente codice:
 ```java
-System.out.print("Questo è un emoticono: \uD83D\uDE0A");
+System.out.print("Questa è un emoticon: \uD83D\uDE0A");
 ```
 Il risultato sarà:
 ```java
-Questo è un emoticono: 😊
+Questa è un emoticon: 😊
 ```
 # Indentazione 
 
