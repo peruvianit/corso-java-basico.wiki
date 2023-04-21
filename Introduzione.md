@@ -34,5 +34,5 @@ _start:
 
 Questo codice definisce una stringa **“Hello World!”** nella sezione .data, quindi scrive la stringa su stdout usando la funzione di sistema write (chiamata tramite l’interruzione 0x80). Infine, il programma esce chiamando la funzione di sistema exit.
 
-**Java** è stato uno dei primi linguaggi di programmazione ad essere integrato con HTML e JavaScript. Java è stato creato per essere un linguaggio di programmazione indipendente dalla piattaforma. Ciò significa che il codice **Java** può essere eseguito su qualsiasi piattaforma che supporta la JVM **(Java Virtual Machine)**.
+**Java** è stato uno dei primi linguaggi di programmazione ad essere integrato con HTML e JavaScript. Java è stato creato per essere un linguaggio di programmazione indipendente dalla piattaforma. Ciò significa che il codice **Java** può essere eseguito su qualsiasi piattaforma che supporta la JVM **([Java virtual machine](https://github.com/peruvianit/corso-java-basico/wiki/JVM-(Java-virtual-machine)))**.
 **Java** viene utilizzato per sviluppare applicazioni desktop, applicazioni web e applicazioni mobili. Java è anche utilizzato per lo sviluppo di applet, che sono piccoli programmi che vengono eseguiti all’interno di un browser web. **Java** è stato utilizzato per sviluppare una vasta gamma di applicazioni, tra cui giochi, applicazioni aziendali e applicazioni scientifiche.
