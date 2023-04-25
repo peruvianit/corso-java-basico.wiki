@@ -1,8 +1,8 @@
 In Java, **le eccezioni** sono oggetti che rappresentano situazioni anomale che si verificano durante l’esecuzione di un programma. Quando si verifica una situazione anomala, il metodo in cui si è verificata **l’eccezione** genera un oggetto **eccezione** e lo lancia. L’oggetto **eccezione** viene quindi passato al metodo chiamante.\
 In Java, le **eccezioni** sono divise in due categorie: 
-* **checked** 
+* **checked**: estendono della classe Execption.
 * **unchecked**: estendono la classe RuntimeException o Error. 
-
+![checked/unchecked](https://github.com/peruvianit/corso-java-basico/blob/main/wiki/checked-unchecked-00.jpg)
 # Checked
 
 Le **eccezioni checked** sono quelle che devono essere gestite dal metodo chiamante e che si riferiscono a condizioni recuperabili. 
