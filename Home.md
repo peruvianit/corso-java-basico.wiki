@@ -40,7 +40,7 @@
 - Altre operazioni con i file
 
 `Quinta Parte - Eccezioni`
-- Checked/unchecked
+- [checked-unchecked](https://github.com/peruvianit/corso-java-basico/wiki/Checked-Unchecked)
 - Blocco Try/Catch/Finally
 - throw
 - throws
