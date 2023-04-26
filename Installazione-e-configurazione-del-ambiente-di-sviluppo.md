@@ -9,3 +9,5 @@ In sintesi, i passi da seguire sono:
 Per verificare i requisiti di sistema e per l’installazione di Java, puoi consultare la pagina ufficiale di Java:
 * [Oracle](https://www.oracle.com/it/java/)
 * [OpenJdk](https://openjdk.org/projects/jdk/)
+
+Oracle Corporation è il proprietario di **Java**. **OpenJDK** è un’implementazione open source della piattaforma Java Standard Edition (Java SE). **OpenJDK** è stato originariamente creato da Sun Microsystems nel 2006 e successivamente acquisito da Oracle Corporation nel 2010. **OpenJDK** è il progetto di riferimento per la piattaforma Java SE.
