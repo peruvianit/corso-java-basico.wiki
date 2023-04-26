@@ -10,4 +10,7 @@ Per verificare i requisiti di sistema e per l’installazione di Java, puoi cons
 * [Oracle](https://www.oracle.com/it/java/)
 * [OpenJdk](https://openjdk.org/projects/jdk/)
 
-Oracle Corporation è il proprietario di **Java**. **OpenJDK** è un’implementazione open source della piattaforma Java Standard Edition (Java SE). **OpenJDK** è stato originariamente creato da Sun Microsystems nel 2006 e successivamente acquisito da Oracle Corporation nel 2010. **OpenJDK** è il progetto di riferimento per la piattaforma Java SE.
+Oracle Corporation è il proprietario di **Java**, a partire da JDK 11, la licenza è passata al Oracle Technology Network License Agreement (OTNLA), che richiede l’acquisto di un abbonamento Java SE da utilizzare nella produzione commerciale. Questa licenza è stata applicata anche agli aggiornamenti di JDK 8 da aprile (aggiornamento 211/212). 
+**OpenJDK** è un’implementazione open source della piattaforma Java Standard Edition (Java SE). **OpenJDK** è stato originariamente creato da Sun Microsystems nel 2006 e successivamente acquisito da Oracle Corporation nel 2010. **OpenJDK** è il progetto di riferimento per la piattaforma Java SE.OpenJDK è rilasciato sotto licenza GPL v2.
+
+>La GNU General Public License (GPL) è una licenza fortemente copyleft per software libero. La versione 2 della licenza GPL è stata pubblicata nel 1991 e consente la distribuzione di software libero e open source.
