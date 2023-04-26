@@ -1,6 +1,6 @@
 Il metodo **toString()** è un metodo della classe Object di **Java** che restituisce una rappresentazione in formato stringa dell’oggetto su cui viene chiamato. Questo metodo può essere sovrascritto dalle classi figlie per fornire una rappresentazione più significativa dell’oggetto.
 
-Il metodo **hashCode()** invece restituisce un valore intero che rappresenta l’**hash** code dell’oggetto su cui viene chiamato. Questo valore viene utilizzato dalle strutture dati come le tabelle **hash** <ins>per identificare l’oggetto in modo univoco</ins>.
+Il metodo **hashCode()** invece restituisce un valore intero che rappresenta l’hash code dell’oggetto su cui viene chiamato. Questo valore viene utilizzato dalle strutture dati come le tabelle hash <ins>per identificare l’oggetto in modo univoco</ins>.
 
 Esempio di come utilizzare i metodi **toString()** e **hash()** in **Java**:
 ```java
