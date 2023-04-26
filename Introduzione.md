@@ -1,4 +1,4 @@
-Java è un linguaggio di programmazione ad alto livello <ins>**sviluppato da Sun Microsystems nel 1995**</ins>. Il linguaggio **Java** è stato creato a partire da ricerche effettuate alla **Stanford University** agli inizi degli anni novanta. **Java** è stato annunciato ufficialmente il **23 maggio 1995** a **SunWorld**.
+Java è un linguaggio di programmazione orientato agli oggetti ad alto livello <ins>**sviluppato da Sun Microsystems nel 1995**</ins>. Il linguaggio **Java** è stato creato a partire da ricerche effettuate alla **Stanford University** agli inizi degli anni novanta. **Java** è stato annunciato ufficialmente il **23 maggio 1995** a **SunWorld**.
 
 >Un **linguaggio di programmazione ad alto livello** è un linguaggio di programmazione progettato per essere più facilmente compreso e memorizzato dall’uomo. Alcuni esempi di linguaggi di programmazione ad alto livello sono **C++, Java e Python**.\
 I vantaggi dei linguaggi di programmazione ad alto livello sono molteplici:
