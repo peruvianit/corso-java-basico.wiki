@@ -36,7 +36,7 @@
 `Quarta Parte - Lavorare con i file`
 - [Lettura e Scrittura](https://github.com/peruvianit/corso-java-basico/wiki/Lettura-e-Scrittura)
 - Lettura e scrittura mista
-- Altre operazioni con i file
+- [Altre operazioni con i file](https://github.com/peruvianit/corso-java-basico/wiki/Altre-operazioni-con-i-file)
 
 `Quinta Parte - Eccezioni`
 - [checked-unchecked](https://github.com/peruvianit/corso-java-basico/wiki/Checked-Unchecked)
