@@ -41,7 +41,7 @@
 
 `Quinta Parte - Eccezioni`
 - [checked-unchecked](https://github.com/peruvianit/corso-java-basico/wiki/Checked-Unchecked)
-- Blocco Try/Catch/Finally
+- [https://github.com/peruvianit/corso-java-basico/wiki/Blocco-try-catch-finally](Blocco try-catch-finally)
 - throw
 - throws
 - Creazione eccezioni
