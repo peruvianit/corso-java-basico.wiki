@@ -3,6 +3,8 @@ In Java, le **eccezioni** sono divise in due categorie:
 * **checked**: estendono della classe Execption.
 * **unchecked**: estendono la classe RuntimeException o Error. 
 ![checked/unchecked](https://github.com/peruvianit/corso-java-basico/blob/main/wiki/checked-unchecked-00.jpg)
+>La classe **Throwable** è la superclasse di tutti gli errori e le eccezioni nel linguaggio Java. Solo gli oggetti che sono istanze di questa classe (o di una delle sue sottoclassi) vengono lanciati dalla Java Virtual Machine o possono essere lanciati con la parola chiave **throw**.\
+Le due sottoclassi dirette di **Throwable** sono **Error ed Exception**. La classe **Error** dovrebbe essere riservata per situazioni anomale legate a malfunzionamenti della macchina virtuale Java; in genere, queste non dovrebbero essere gestite, perché corrispondono a situazioni che per definizione si considerano irrecuperabili.
 # Checked
 
 Le **eccezioni checked** sono quelle che devono essere gestite dal metodo chiamante e che si riferiscono a condizioni recuperabili. 
