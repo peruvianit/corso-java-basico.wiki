@@ -115,7 +115,7 @@ public class Main {
 ```
 In questo esempio, viene creato un nuovo oggetto **BufferedWriter** che scrive i dati nel file “output.txt”. Viene quindi scritta la stringa “Hello World!” nel file e il writer viene chiuso.
 
-## Chiusura file
+## Chiusura file utilizzando finally
 
 Puoi chiudere un file utilizzando la clausola **“finally”** del blocco **“try-catch”**. In questo modo, il file verrà chiuso anche se si verifica un’eccezione durante l’esecuzione del programma. Ecco un esempio di come utilizzare la clausola **“finally”** per chiudere un file:
 
@@ -142,3 +142,18 @@ public class Main {
 }
 ```
 In questo esempio, viene creato un nuovo oggetto **FileWriter** che scrive i dati nel file “output.txt”. Viene quindi scritta la stringa “Hello World!” nel file. Infine, il writer viene chiuso utilizzando la clausola **“finally”**.
+
+## Chiusura file utilizzando try-with-resources
+
+In Java, è possibile utilizzare la clausola **“try-with-resources”** per chiudere automaticamente un file dopo averlo aperto e scritto o letto i dati al suo interno. La clausola **“try-with-resources”** è disponibile a partire da Java 7.
+
+Esempio di come utilizzare la clausola **“try-with-resources”** per chiudere automaticamente un file:
+
+```java
+try (FileWriter writer = new FileWriter("output.txt")) {
+    writer.write("Hello World!");
+} catch (IOException e) {
+    e.printStackTrace();
+}
+```
+In questo esempio, viene creato un nuovo oggetto **FileWriter** che scrive i dati nel file “output.txt”. Viene quindi scritta la stringa “Hello World!” nel file. Infine, il writer viene chiuso automaticamente utilizzando la clausola **“try-with-resources”**.
