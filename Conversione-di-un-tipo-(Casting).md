@@ -1,6 +1,6 @@
 In Java, il casting è il processo di **conversione di un tipo** di dato in un altro. Ci sono due tipi di casting in Java: 
-* il **widening casting** (automatico) 
-* il **narrowing casting** (manuale).
+* **widening casting** (automatico) 
+* **narrowing casting** (manuale).
 
 # widening casting
 
