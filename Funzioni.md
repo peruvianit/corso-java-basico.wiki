@@ -43,3 +43,5 @@ public static int factorial(int n) {
 ```
 
 In questo esempio, la funzione factorial richiama se stessa con un valore decrementato di uno fino a quando non raggiunge il caso base (quando n è uguale a zero). Quando viene raggiunto il caso base, la funzione restituisce il valore 1 e **la chiamata ricorsiva** viene risolta.
+
+> le **funzioni ricorsive** possono causare problemi di stack overflow se non sono scritte correttamente.
