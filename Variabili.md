@@ -30,3 +30,12 @@ alcuni consigli per scegliere un buon nome per una variabile in **Java**:
 * Usa nomi che siano facili da leggere e pronunciare.
 * Usa la convenzione di denominazione Java: il nome della variabile dovrebbe iniziare con una lettera minuscola e le parole successive dovrebbero iniziare con una lettera maiuscola **(notazione lowerCamelCase)**.
 * Evita di usare parole chiave riservate di Java come nomi di variabili.
+
+# Constante
+Una **costante** è un valore che non può essere modificato una volta assegnato. Per definire costanti in Java è possibile utilizzare il modificatore **“final”**. Una variabile dichiarata **final** si comporta come una costante. 
+
+Esempio di come si definisce una costante:
+```java
+final int COSTANTE = 10;
+```
+In questo esempio, “COSTANTE” è il nome della costante e “10” è il valore assegnato ad essa. La parola chiave **“final”** indica che la variabile non può essere modificata.
