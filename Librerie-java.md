@@ -72,3 +72,10 @@ public class MiaClasse {
     // corpo della classe
 }
 ```
+
+i vantaggi dei package sono:
+
+* **Raggruppamento logico delle classi**: le classi che appartengono allo stesso package sono logicamente correlate tra loro e forniscono funzionalità simili.
+* **Riduzione delle collisioni di nomi**: l’utilizzo dei package consente di evitare collisioni di nomi tra classi con lo stesso nome appartenenti a package diversi.
+* **Controllo degli accessi**: i membri di una classe possono essere dichiarati pubblici o privati, ma anche protetti o visibili solo all’interno del package.
+* **Riuso del codice**: i package possono essere utilizzati per organizzare librerie di classi riutilizzabili in diversi progetti.
