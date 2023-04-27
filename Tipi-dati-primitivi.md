@@ -19,4 +19,4 @@ In Java, le variabili vengono dichiarate specificando il tipo di dato della vari
 int numeroRuote;
 ```
 
-In questo modo si dichiara una variabile di tipo intero chiamata “numero” che può contenere un valore intero.
+In questo modo si dichiara una variabile di tipo intero chiamata “numeroRuote” che può contenere un valore intero.
