@@ -20,3 +20,11 @@ int numeroRuote;
 ```
 
 In questo modo si dichiara una variabile di tipo intero chiamata “numeroRuote” che può contenere un valore intero.
+
+# Esercizi
+
+1. Scrivi un programma Java che stampe a video un numero intero.
+2. Scrivi un programma Java che stampe a video un numero decimale.
+3. Scrivi un programma Java che stampe a video un numero float.
+4. Scrivi un programma Java che stampe a video un numero booleano.
+
