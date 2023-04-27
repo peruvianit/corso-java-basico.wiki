@@ -30,3 +30,5 @@ public class Veicolo {
 }
 ```
 In questo esempio, la classe Veicolo ha tre variabili di istanza: tipo, modello e anno. Il **costruttore** della classe prende tre parametri: tipo, modello e anno. Quando viene creato un nuovo oggetto della classe Veicolo, il **costruttore** viene chiamato automaticamente e inizializza le variabili di istanza con i valori passati come parametri.
+
+> La parola chiave **“this”** in Java viene utilizzata per fare riferimento all’oggetto corrente. In particolare, si usa il riferimento **“this”** davanti a un oggetto o una variabile per evitare problemi di ambiguità tra attributi e metodi o costruttori che hanno lo stesso identificativo.
