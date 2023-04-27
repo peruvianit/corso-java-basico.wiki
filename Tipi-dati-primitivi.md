@@ -11,7 +11,7 @@ Java definisce <ins>**8** tipi di dati primitivi</ins> che sono:
 **float**: tipo floating point a 32-bit; valori da ±1,4 x 10^-45 a ±3,4 x 10^38\
 **double**: tipo floating point a 64-bit; valori da ±4,9 x 10^-324 a ±1,8 x 10^308\
 **char**: tipo carattere Unicode a 16-bit; valori da ‘\u0000’ (o zero) a ‘\uffff’\
-**boolean**: tipo logico che può assumere solo i valori true o false\
+**boolean**: tipo logico che può assumere solo i valori true o false
 
 In Java, le variabili vengono dichiarate specificando il tipo di dato della variabile e il nome della variabile. Ad esempio, per dichiarare una variabile di tipo intero chiamata “numeroRuote”, si può scrivere:
 
