@@ -50,3 +50,25 @@ public class Scanner{
     }
 }
 ```
+
+# package
+
+Un **package** è un meccanismo per organizzare classi correlate e interfacce in un singolo spazio dei nomi. I **package** consentono di creare una gerarchia di pacchetti e di classi che possono essere utilizzati per organizzare il codice in modo logico e coerente.\
+Per creare un **package** , è sufficiente definire delle classi che appartengono ad esso utilizzando l’espressione 
+```java 
+package nome_package;
+``` 
+
+e inserendo le stesse in opportune directory (in cui il separatore ‘.’ va sostituito con ‘/’).
+
+Ad esempio, se si vuole creare un package chiamato **com.example.mio_package**, è necessario creare una directory chiamata **com**, all’interno della quale creare una directory chiamata **example**, e all’interno di quest’ultima creare una directory chiamata **mio_package**.
+
+In ogni file .java che appartiene al package, è necessario inserire la dichiarazione del **package** come prima istruzione.
+
+```java
+package com.example.mio_package
+
+public class MiaClasse {
+    // corpo della classe
+}
+```
