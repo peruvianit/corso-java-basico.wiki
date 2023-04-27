@@ -71,6 +71,8 @@ public class Auto extends Veicolo {
 
 Nell’esempio sopra la classe Auto eredita tutti i campi e i metodi della classe Veicolo e aggiunge due nuovi campi: marca e modello.
 
+> La parola chiave **“super”** in Java è correlata all’ereditarietà. L’ereditarietà è un concetto importante di programmazione orientata agli oggetti. Consente di utilizzare le proprietà e i metodi della classe già esistente in una nuova classe. La parola chiave **“super”** viene utilizzata per chiamare una funzione o un metodo nella superclasse.
+
 # Classe Astratta
 Una **classe astratta** è una classe che non può essere istanziata direttamente, ma può essere utilizzata come classe base per altre classi. Una classe astratta può contenere metodi astratti (senza implementazione) e metodi concreti (con implementazione).
 
