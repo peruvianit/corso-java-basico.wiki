@@ -39,7 +39,7 @@ public class HelloWorld {
 
 # Commenti
 
-In Java ci sono due tipi di **commenti**: il commento su una sola riga che inizia con due barre oblique “//” e il commento su più righe che inizia con "/*" e termina con "*/".La differenza principale tra i due tipi di commenti è che il commento su una sola riga viene utilizzato per commentare una sola riga di codice, mentre il commento su più righe viene utilizzato per commentare più righe di codice.\
+In Java ci sono due tipi di **commenti**: il commento su una sola riga che inizia con due barre oblique “//” e il commento su più righe che inizia con "/\*" e termina con "\*/".La differenza principale tra i due tipi di commenti è che il commento su una sola riga viene utilizzato per commentare una sola riga di codice, mentre il commento su più righe viene utilizzato per commentare più righe di codice.\
 I **commenti** sono utilizzati per rendere il codice più leggibile e comprensibile. Inoltre, i commenti possono aiutare a spiegare il funzionamento del codice e a documentare il codice per gli altri programmatori.
 
 Esempio di codice Java con commenti su una riga e su più righe:
