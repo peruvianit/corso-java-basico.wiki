@@ -59,3 +59,61 @@ public class Main {
 ```
 
 > Quando si compila un programma Java, i **commenti** vengono ignorati dal compilatore e non vengono inclusi nel file di classe generato. I **commenti** vengono utilizzati solo per scopi di documentazione e non influiscono sul funzionamento del programma.
+
+# Formattazione
+
+Ci sono diversi modi per formattare le stringhe in Java. Alcuni dei metodi più comuni includono:
+
+* **String.format()**: questo metodo accetta una stringa di formato e un elenco di argomenti che verranno formattati e restituiti come una nuova stringa.
+* **System.out.printf()**: questo metodo funziona allo stesso modo di **String.format()**, ma invece di restituire una nuova stringa, stampa la stringa formattata sulla console.
+* **La classe Formatter**: questa classe fornisce un’interfaccia per la formattazione delle stringhe simile a quella di **printf()** in C.
+
+Uno dei modi più comuni è utilizzare il metodo **String.format()** e il flag “0”. Ad esempio, se vuoi formattare un numero intero con almeno 5 cifre, puoi usare il seguente codice:
+```java
+int num = 42;
+String formatted = String.format("%05d", num);
+System.out.println(formatted); // output: 00042
+```
+In questo esempio, la stringa di formato “%05d” indica che il numero deve essere formattato con almeno 5 cifre, riempiendo gli spazi vuoti con zeri.
+
+Se vuoi formattare un numero con spazi invece di zeri, puoi utilizzare lo stesso metodo **String.format()** e il flag " ". Ad esempio:
+```java
+int num = 42;
+String formatted = String.format("% 5d", num);
+System.out.println(formatted); // output: "   42"
+```
+In questo esempio, la stringa di formato “% 5d” indica che il numero deve essere formattato con almeno 5 cifre, riempiendo gli spazi vuoti con spazi.
+
+Per formattare una stringa in Java utilizzando **System.out.println**, è possibile utilizzare il metodo **printf()** di System.out. Il metodo **printf()** accetta una stringa di formato e un elenco di argomenti che verranno formattati e stampati sulla console.
+
+Ad esempio, per stampare una stringa con un valore intero formattato come una stringa a 3 cifre con zeri iniziali, è possibile utilizzare il seguente codice:
+
+```java
+int value = 42;
+System.out.printf("Value: %03d", value);
+```
+
+Questo codice stamperà “Value: 042” sulla console.
+
+Alcuni esempi di formattazione con **System.out.printf()** per tutti i tipi primitivi in Java:
+```java
+// interi
+int num = 42;
+System.out.printf("%d", num); // output: 42
+
+// interi con zeri iniziali
+int num = 42;
+System.out.printf("%05d", num); // output: 00042
+
+// numeri in virgola mobile
+double pi = Math.PI;
+System.out.printf("%.2f", pi); // output: 3.14
+
+// caratteri
+char c = 'a';
+System.out.printf("%c", c); // output: a
+
+// booleani
+boolean b = true;
+System.out.printf("%b", b); // output: true
+```
