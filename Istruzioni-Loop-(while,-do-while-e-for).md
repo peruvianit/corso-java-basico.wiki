@@ -19,7 +19,7 @@ int velocita = 0;
 do {
     System.out.println("La velocità del veicolo è " + velocita);
     velocita += 10;
-} 
+} (velocita < 100)
 ```
 In questo esempio, la variabile velocita viene inizializzata a 0. Il ciclo **do-while** viene eseguito finché la velocità del veicolo è inferiore a 100. Ad ogni iterazione del ciclo, la velocità viene incrementata di 10. La velocità viene stampata a video ad ogni iterazione del ciclo.
 
