@@ -22,3 +22,45 @@ Di seguito sono elencate le principali interfacce di collezione in Java:
 * **Map**: una collezione che rappresenta una mappa di coppie chiave-valore. Specifica i metodi per aggiungere, rimuovere e accedere agli elementi tramite la chiave, come "put", "remove" e "get".
 
 Tutte queste interfacce definiscono i metodi fondamentali che devono essere implementati dalle classi che le implementano. Le classi di collezioni standard di Java come "**ArrayList**", "**HashSet**" e "**HashMap**" implementano queste interfacce e forniscono l'implementazione dei loro metodi.
+
+# Ordinamento (Sort)
+
+Per ordinare una collezione in Java, è possibile utilizzare il metodo "sort" definito nella classe "**Collections**". Questo metodo ordina gli elementi della collezione in base all'ordine naturale degli elementi (ovvero l'ordine definito dal metodo "compareTo" dell'oggetto) o utilizzando un comparatore esterno specificato come parametro.
+
+Ad esempio, se abbiamo un ArrayList di stringhe, possiamo ordinarlo in ordine alfabetico utilizzando il metodo "sort" come segue:
+
+```java
+ArrayList<String> listaStringhe = new ArrayList<String>();
+listaStringhe.add("zeta");
+listaStringhe.add("alfa");
+listaStringhe.add("beta");
+
+Collections.sort(listaStringhe);
+
+System.out.println(listaStringhe);  // stampa: [alfa, beta, zeta]
+
+```
+
+In questo esempio, l'ArrayList "listaStringhe" viene ordinato in ordine alfabetico utilizzando il metodo "sort" della classe "**Collections**". Dopo l'ordinamento, l'ArrayList viene stampato per mostrare gli elementi ordinati.
+
+Se invece vogliamo ordinare la collezione in base a un criterio diverso dall'ordine naturale degli elementi, possiamo fornire un comparatore come parametro al metodo "sort". Ad esempio, se abbiamo un ArrayList di oggetti "Persona" e vogliamo ordinarli in base all'età, possiamo definire un comparatore personalizzato come segue:
+
+```java
+class PersonaAgeComparator implements Comparator<Persona> {
+    public int compare(Persona p1, Persona p2) {
+        return p1.getAge() - p2.getAge();
+    }
+}
+
+ArrayList<Persona> listaPersone = new ArrayList<Persona>();
+listaPersone.add(new Persona("Mario", 30));
+listaPersone.add(new Persona("Luigi", 25));
+listaPersone.add(new Persona("Giuseppe", 40));
+
+Collections.sort(listaPersone, new PersonaAgeComparator());
+
+System.out.println(listaPersone);  // stampa: [Luigi (25), Mario (30), Giuseppe (40)]
+
+```
+
+In questo esempio, definiamo una classe "PersonaAgeComparator" che implementa l'interfaccia "Comparator<Persona>". Questa classe definisce il metodo "compare" che confronta due oggetti "Persona" in base all'età. Quindi, utilizziamo il metodo "sort" della classe "**Collections**" per ordinare l'ArrayList "listaPersone" utilizzando questo comparatore personalizzato. Dopo l'ordinamento, l'ArrayList viene stampato per mostrare le persone ordinate per età crescente.
