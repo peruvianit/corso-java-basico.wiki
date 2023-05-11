@@ -7,6 +7,8 @@ Ecco una lista degli **operatori** Java:
 * (moltiplicazione)
 * / (divisione)
 * % (modulo)
+* ++ (incremento)
+* -- (decremento)
 
 Gli **operatori aritmetici** sono utilizzati per eseguire operazioni matematiche di base come l’addizione, la sottrazione, la moltiplicazione, la divisione e modulo. Ad esempio, se si ha un veicolo che ha percorso 100 km e si vuole aggiungere altri 50 km al percorso totale, si può utilizzare l’operatore di addizione “+”. Quindi il nuovo percorso totale sarà 150 km.
 
