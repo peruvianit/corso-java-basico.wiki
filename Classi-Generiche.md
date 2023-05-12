@@ -72,3 +72,38 @@ public <T extends Number> T sum(T a, T b) {
 In questo esempio, il parametro di tipo "T" <ins>è limitato ad estendere la classe Number</ins> utilizzando **extends Number**. Questo significa che il metodo funziona solo con oggetti che estendono la classe Number, come Integer, Double, Float, etc. Il metodo restituisce un valore di tipo T, che può essere qualsiasi tipo di oggetto che estende la classe Number.
 
 L'utilizzo di metodi generici può rendere il codice più flessibile e riutilizzabile, poiché consente di scrivere un solo metodo che può funzionare con diversi tipi di oggetti. Inoltre, l'utilizzo di **metodi generici** può ridurre gli errori di compilazione, poiché i tipi di oggetti che vengono utilizzati sono controllati a tempo di compilazione.
+
+# Tipo Class<?>
+
+In Java, il tipo **Class<?>** viene utilizzato per rappresentare una classe in modo generico, senza specificare il tipo degli oggetti che essa contiene. Questo tipo può essere utilizzato in molte situazioni, ad esempio per passare una classe come parametro a un metodo generico o per ottenere informazioni sulla struttura di una classe in modo dinamico.
+
+In particolare, **Class\<?>** può essere utilizzato per ottenere informazioni sui campi, i metodi e i costruttori di una classe utilizzando la reflection. Ad esempio, il metodo getDeclaredFields() della classe **Class\<?>** restituisce un array di oggetti Field che rappresentano i campi dichiarati nella classe, mentre il metodo getDeclaredMethods() restituisce un array di oggetti Method che rappresentano i metodi dichiarati nella classe.
+
+Esempio di come utilizzare **Class<?>** per ottenere informazioni sui campi di una classe:
+
+```java
+public static void printFields(Class<?> clazz) {
+    Field[] fields = clazz.getDeclaredFields();
+    for (Field field : fields) {
+        System.out.println(field.getName() + " - " + field.getType());
+    }
+}
+```
+In questo esempio, il metodo printFields prende in input un oggetto **Class<?>** e utilizza il metodo getDeclaredFields() per ottenere un array di oggetti Field che rappresentano i campi della classe. Il metodo itera poi su questo array e stampa il nome e il tipo di ciascun campo.
+
+Si può utilizzare questo metodo per ottenere informazioni sui campi di qualsiasi classe, ad esempio:
+
+```java
+public class MyClass {
+    private int myInt;
+    private String myString;
+    
+    // ... altri campi e metodi ...
+}
+
+public static void main(String[] args) {
+    MyClass myObj = new MyClass();
+    printFields(myObj.getClass());
+}
+```
+In questo esempio, viene creato un oggetto di tipo MyClass e il metodo printFields viene chiamato passando il tipo di myObj come parametro. Il metodo stampa il nome e il tipo di ciascun campo della classe MyClass.
